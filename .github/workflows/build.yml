@@ -15,11 +15,8 @@ jobs:
     name: Build Android APK
     runs-on: ubuntu-latest
 
-    env:
-      ANDROID_HOME: /usr/local/lib/android/sdk
-
     steps:
-      - name: Checkout project
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Java 17
@@ -29,26 +26,25 @@ jobs:
           java-version: '17'
           cache: gradle
 
-      - name: Accept Android licenses
+      - name: Locate Android SDK
         run: |
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
+          command -v sdkmanager
+
+      - name: Accept Android licenses
+        run: yes | sdkmanager --licenses || true
 
       - name: Install Android SDK packages
         run: |
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
-            "platform-tools" \
-            "platforms;android-35" \
-            "build-tools;35.0.0"
+          sdkmanager "platform-tools"
+          sdkmanager "platforms;android-35"
+          sdkmanager "build-tools;35.0.0"
 
-      - name: Check project
-        run: |
-          ls -la
-          ls -la app/src/main
-
-      - name: Grant Gradle permission
+      - name: Make Gradle executable
         run: chmod +x gradlew
 
-      - name: Build APK
+      - name: Build Android APK
         run: ./gradlew assembleDebug --stacktrace
 
       - name: Upload APK
