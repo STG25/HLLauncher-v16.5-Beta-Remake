@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 1,
+  "policy": "Only mark an in-game mod as supported after testing a legitimate game-supported API and package.",
+  "games": [
+    {
+      "gameId": "game_001",
+      "gameName": "GMM2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_002",
+      "gameName": "Dude Theft Wars",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_003",
+      "gameName": "Among Us",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_004",
+      "gameName": "Cursed House Multiplayer",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_005",
+      "gameName": "Granny Charpter Two Re - Encounter",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_006",
+      "gameName": "School Boy Runaway",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_007",
+      "gameName": "Granny Recaptured",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_008",
+      "gameName": "Backrooms Multiplayer",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_009",
+      "gameName": "Axes.io",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_010",
+      "gameName": "Chicken Gun",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_011",
+      "gameName": "Horror Playtime Multiplayer",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_012",
+      "gameName": "Super Bear Adventure",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_013",
+      "gameName": "Shadow fight 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_014",
+      "gameName": "Madout 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_015",
+      "gameName": "Payback 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_016",
+      "gameName": "Special Forces Group 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_017",
+      "gameName": "Harekat 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_018",
+      "gameName": "Hide Online",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_019",
+      "gameName": "Car Parking Multiplayer",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_020",
+      "gameName": "Dinos Online",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_021",
+      "gameName": "Granny 3",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_022",
+      "gameName": "granny 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_023",
+      "gameName": "Strike Fortress Box",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_024",
+      "gameName": "Memes Wars",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_025",
+      "gameName": "FR Legends",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_026",
+      "gameName": "Skebob Gun",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_027",
+      "gameName": "Sand box 3D",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_028",
+      "gameName": "IShowSpeed Horror",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_029",
+      "gameName": "Time TO Wake Up",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_030",
+      "gameName": "Wild Animals Online",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_031",
+      "gameName": "Ice Cream 1",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_032",
+      "gameName": "Granny",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_033",
+      "gameName": "Smash Hit",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_034",
+      "gameName": "Flat Zombies",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_035",
+      "gameName": "Bhop pro",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_036",
+      "gameName": "Hill Climb Racing",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_037",
+      "gameName": "Red Ball 4",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_038",
+      "gameName": "Stick War Legacy",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_039",
+      "gameName": "Los Angeles Crimes",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_040",
+      "gameName": "Reach Buggy Racing 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_041",
+      "gameName": "Knife Hit",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_042",
+      "gameName": "PayBack 3",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_043",
+      "gameName": "GTA San - Andreas",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_044",
+      "gameName": "Genshin Impact",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_045",
+      "gameName": "Granny 3 Enhanced",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_046",
+      "gameName": "Tanks Blitz",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_047",
+      "gameName": "Jurrasic Clash",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_048",
+      "gameName": "99 Nights in the Forest",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_049",
+      "gameName": "Spider Horror Multiplayer",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_050",
+      "gameName": "5 Nights at Bobr v2.0",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_051",
+      "gameName": "Survival Simulator",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_052",
+      "gameName": "Ludo King",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_053",
+      "gameName": "Paper.io 2",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_054",
+      "gameName": "Geometry Dash",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    },
+    {
+      "gameId": "game_055",
+      "gameName": "Artmate",
+      "gameVersion": "unknown",
+      "modVersion": null,
+      "status": "not_verified",
+      "supportedModApi": false,
+      "verifiedInGameMods": [],
+      "notes": "No game-specific mod package or official integration has been verified. Launcher profile options only."
+    }
+  ]
+}

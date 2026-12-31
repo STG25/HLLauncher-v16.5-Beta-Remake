@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "defaultTheme": "hl_neon_blue",
+  "themes": [
+    {
+      "id": "hl_neon_blue",
+      "name": "HL Neon Blue",
+      "background": "#050914",
+      "surface": "#0C162A",
+      "accent": "#00B4FF",
+      "text": "#EBF5FF",
+      "muted": "#AAB7C8"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "background": "#080B12",
+      "surface": "#141B29",
+      "accent": "#6EA8FF",
+      "text": "#F2F5FA",
+      "muted": "#A8B0BD"
+    },
+    {
+      "id": "violet",
+      "name": "Neon Violet",
+      "background": "#090713",
+      "surface": "#19132B",
+      "accent": "#A78BFA",
+      "text": "#F5F0FF",
+      "muted": "#B8AFCB"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "productivity",
+      "name": "Launcher & reminders"
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility & controls"
+    },
+    {
+      "id": "performance",
+      "name": "Performance checklist"
+    },
+    {
+      "id": "network",
+      "name": "Network checklist"
+    },
+    {
+      "id": "profile",
+      "name": "Personal profile & notes"
+    },
+    {
+      "id": "safety",
+      "name": "Fair play & safety"
+    }
+  ]
+}

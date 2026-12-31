@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "settings": {
+    "persistToggleState": true,
+    "persistNotes": true,
+    "showCompatibilityWarnings": true,
+    "allowUnknownGameIntegrations": false,
+    "enableGameCodeInjection": false,
+    "enableMemoryEditing": false,
+    "enableAntiCheatBypass": false
+  },
+  "optionTypes": [
+    "toggle",
+    "text_note"
+  ],
+  "storageRules": {
+    "scope": "per_game",
+    "privateToApp": true,
+    "defaults": "disabled"
+  }
+}
